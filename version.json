@@ -1,5 +1,5 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Invoices: 5 working days by default, and changing a due date updates the payment terms"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Invoices without GST now show the LUT number"
 }
