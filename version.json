@@ -1,5 +1,5 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Invoices without GST now show the LUT number"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "Billing day for recurring clients, and automatic PIs move month names forward"
 }
