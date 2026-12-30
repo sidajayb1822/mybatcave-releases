@@ -1,5 +1,5 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Billing day for recurring clients, and automatic PIs move month names forward"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "Client credits, older contracts without GST, TDS on paid invoices, expense editing, and names on the revenue graph"
 }
